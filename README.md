@@ -40,8 +40,14 @@ The project followed a structured data-cleaning workflow:
 
 ## Repository Structure
 
+
+## Repository Structure
+
 ```text
 Retail-Store-Sales-Data-Cleaning/
+│
+├── Datasets/
+│   └── retail_store_sales.csv
 │
 ├── sql/
 │   ├── 01_database_setup.sql
@@ -50,9 +56,11 @@ Retail-Store-Sales-Data-Cleaning/
 │   ├── 04_duplicate_checks.sql
 │   ├── 05_text_standardization.sql
 │   ├── 06_data_type_conversion.sql
-│   └── 07_data_validation.sql
+│   ├── 07_data_validation.sql
+│   └── retail_sales_data_cleaning_master.sql
 │
 └── README.md
+
 ```
 
 ## Skills Demonstrated
