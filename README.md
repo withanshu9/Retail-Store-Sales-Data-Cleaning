@@ -23,7 +23,15 @@ The project followed a structured data-cleaning workflow:
 7. **Data Validation** – Checked business rules, numerical values, and relationships between records.
 
 ## Key Findings
-- Identified and handled blank values by converting them into NULL.
+
+- Identified missing values in five columns:
+  - Item: 1,213
+  - Price_Per_Unit: 609
+  - Quantity: 604
+  - Total_Spent: 604
+  - Discount_Applied: 4,199
+- Converted blank strings into SQL NULL values.
+- Used a separate staging table to preserve the original raw dataset during cleaning.
 - Found no duplicate transaction IDs or completely duplicated records.
 - Preserved missing discount information as NULL rather than assuming it was FALSE.
 - Confirmed that total spending matched price per unit multiplied by quantity wherever all required values were available.
@@ -48,6 +56,7 @@ Retail-Store-Sales-Data-Cleaning/
 ```
 
 ## Skills Demonstrated
+
 - MySQL
 - SQL Data Cleaning
 - Data Profiling
@@ -58,6 +67,6 @@ Retail-Store-Sales-Data-Cleaning/
 - Relational Database Concepts
 
 ## Project Status
-**Data Cleaning: Completed**
 
-Exploratory Data Analysis (EDA): Planned
+- **Data Cleaning:** Completed
+- **Exploratory Data Analysis (EDA):** Upcoming
